@@ -8,4 +8,8 @@ public class Hello
     {
         Console.WriteLine($"Hello, {username}!");
     }
+    public void printUsername(string username, string greeting)
+    {
+        Console.WriteLine($"{greeting}, {username}!");
+    }
 }

@@ -2,7 +2,6 @@
 bin/
 obj/
 out/
-
 # User-specific files
 *.user
 *.suo
@@ -44,3 +43,4 @@ yarn-error.log
 # Others
 *.DS_Store
 Thumbs.db
+/obj/Debug/net8.0/GithubTest.AssemblyInfo.cs
