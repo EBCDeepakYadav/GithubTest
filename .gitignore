@@ -2,6 +2,7 @@
 bin/
 obj/
 out/
+/obj
 # User-specific files
 *.user
 *.suo
